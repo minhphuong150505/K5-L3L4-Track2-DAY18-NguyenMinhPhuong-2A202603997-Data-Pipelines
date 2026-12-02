@@ -4,12 +4,12 @@
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
-- Lớp:
-- Repo bài nộp:
-- Commit được nộp:
-- Python, hệ điều hành và phiên bản dependency thực tế:
+- Họ và tên: Nguyễn Minh Phương
+- MSSV: 2A202603997
+- Lớp: K5 · L3/L4 · Track 2
+- Repo bài nộp: [K5-L3L4-Track2-DAY18-NguyenMinhPhuong-2A202603997-Data-Pipelines](https://github.com/minhphuong150505/K5-L3L4-Track2-DAY18-NguyenMinhPhuong-2A202603997-Data-Pipelines)
+- Commit được nộp: `4b625e8` (mốc code M1–M5 đã kiểm thử)
+- Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.3, Ubuntu 24.04.4 LTS, pytest 8.4.2
 
 ## 2. Tóm tắt cách làm
 
